@@ -1,0 +1,17 @@
+BUILD ONLY (parent bundles+submits) one free make.fun micro. Bos blanket authorization 20 Dec 2026: process/test/push flagged FREE kits without asking; do not ask user, do not request slug sentence. Paid steps forbidden.
+
+Slug: u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103
+Verified by parent 22 Dec ~11:25 WIB: status open, entryFeeUsd null, $2/top3, deadline 2026-12-22T23:55Z (23 Dec 06:55 WIB), opens 2026-12-22T03:56:48Z, gate entry.txt UTF-8 1-120 chars, no alim3596 submission yet, 515 submissions. Blind rounds 22 Dec 17:36, 23 Dec 00:15, 06:55 WIB.
+Title: Biscuit Settles the Roast
+Entry EXACT (118 chars): To Dad, from Biscuit: your left slipper was collateral for the roast. Take the socks, and the gravy boat stays silent.
+Winner pattern: specific concrete setup + absurd escalation + twist in final words, dense, unique; avoid generic Santa/socks-decoy cliches already in titles.
+
+Steps:
+1. Download kit tarball https://make.fun/c/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/kit to sibling ~/workspace/makefun-bounties/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103-kitfiles/kit.tar.gz and extract there (NOT in repo). Read RULES.txt/competition.yaml gate.
+2. Repo ~/workspace/makefun-bounties/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103-r1 standalone: git init -b master FIRST (parent is shared repo), then makefun init via kit cli/makefun.mjs with Node 22 ~/workspace/node-v22.23.5-linux-x64/bin/node, --competition slug --license MIT --keypair ~/workspace/git-forge/makefun-keypair.json (never print key). Record anchor/drand.
+3. Write prompt.txt BEFORE main.py (verbatim task prompt describing build). Write main.py via write tool TWICE with real revision between (v1 weaker, v2 final exact entry): pure stdlib, writes entry.txt to MAKEFUN_OUTPUT_DIR or OUTPUT_DIR or /output, guard 1 line 1-120 chars. README.md with 3 badges link-wrapped to https://make.fun/bounty/<slug>: competition badge https://make.fun/badge/<slug>.svg, rank https://make.fun/badge/<slug>/Alim-14-code/<slug>-r1/rank.svg, reward .../reward.svg — verify each HTTP 200 via curl -o /dev/null -w. LICENSE first line exactly SPDX-License-Identifier: MIT. owner.json {"wallet":"86EpJsR5wCt14Ua1BeacnMUH3TRwA9nARxbuUY6BFc6c"} if init didn't create it (check what init creates; previous repos had owner.json in NOTES).
+4. Test: MAKEFUN_OUTPUT_DIR=/tmp/gift-tag-out python3 -P -s main.py from /tmp cwd, verify exact entry 118 chars 1 line.
+5. Commit all, create GitHub public repo Alim-14-code/<slug>-r1 via gh (homepage bounty URL, topics makefun), push master, verify via gh api contents endpoint (not raw curl) main.py/README/LICENSE sizes, badges read back exact.
+6. Write NOTES ~/workspace/makefun-bounties/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103-r1-NOTES.md with all facts incl your session id if known, HEAD sha, anchor, badge 200s, test result, state BUILD ONLY parent bundle+submit, blanket authorization note.
+Do NOT bundle, do NOT submit, do NOT print secrets/claim codes.
+Report: HEAD, anchor, GitHub URL, badge status, test, session id, blocker if any. Plain.
